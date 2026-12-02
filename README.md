@@ -5,7 +5,7 @@
 # IBM-ULT3582-TL---DELL-POWERVAULT-132T---ADIC-SCALAR-24 : LTO4–8 R3 M8
 Modified Firmware for IBM ULT3582-TL - DELL POWERVAULT 132T - ADIC SCALAR 24 to accept LTO4 LTO5 LTO6 LTO7 & LTO8 tape drives from IBM, the firmware also supports Type M formats in the Inventory and Barcode Logic. ensure the dip switches are set identically to the original drive as well as the Blue J8 LDI connector being reconnected to the drive.
 
-FC ID Jumper (Black loop) needs to be plugged into J39 for drives above LTO4, this is taken from original LTO1 or LTO2 drive.
+FC ID Jumper (Black loop) needs to be plugged into Connector J39 (left most plug on rear of drive) for all drives above LTO4, this is taken from original LTO1 or LTO2 drive, dip switch settings on drive must be: 1,3,7 ON 2,4,5,6,8 OFF
 
 R3 permits `M8` barcodes only on an exactly identified TD8, for already
 initialized M8 tapes. It does not initialize blank M8-labelled tapes at this point.
