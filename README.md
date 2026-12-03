@@ -2,7 +2,11 @@
 
 <img width="2485" height="231" alt="LTO7 Tape Drive" src="https://github.com/user-attachments/assets/62314fc4-70a9-4ce9-8e29-14e0eddfcaff" />
 
-# IBM-ULT3582-TL---DELL-POWERVAULT-132T---ADIC-SCALAR-24 : LTO4–8 R3 M8
+R4 adds visible revision **R4** and build date **2026-12-02** to the application
+line in boot, `ver` and configuration reports. Compact fields show **`R04.261202`** on all three OEMs: `R04` is project
+revision 4 and `261202` is the build date in YYMMDD form.
+
+# IBM-ULT3582-TL---DELL-POWERVAULT-132T---ADIC-SCALAR-24 : LTO4–8 R4 M8
 Modified Firmware for IBM ULT3582-TL - DELL POWERVAULT 132T - ADIC SCALAR 24 to accept LTO4 LTO5 LTO6 LTO7 & LTO8 tape drives from IBM, the firmware also supports Type M formats in the Inventory and Barcode Logic. ensure the dip switches are set identically to the original drive as well as the Blue J8 LDI connector being reconnected to the drive.
 
 FC ID Jumper (Black loop) needs to be plugged into Connector J39 (left most plug on rear of drive) for all drives above LTO4, this is taken from original LTO1 or LTO2 drive, dip switch settings on drive must be: 1,3,7 ON 2,4,5,6,8 OFF
@@ -27,19 +31,19 @@ Moving a tape directly into the drive and initializing from inside ITDT is possi
 ### IBM 3582-L23 — 314B.GY001
 
 ```powershell
-.\tools\dls24.exe -C1 -F .\firmware\library\ibm\3582-LTO-314B-LTO4-8-R3-M8-EXPERIMENTAL.lif
+.\tools\dls24.exe -C1 -F .\firmware\library\ibm\3582-LTO-314B-LTO4-8-R4-M8-EXPERIMENTAL.lif
 ```
 
 ### Dell PowerVault 132T LTO — 314D.GY001
 
 ```powershell
-.\dls24.exe -C1 -F .\firmware\library\dell\PV132T-LTO-314D-LTO4-8-R3-M8-EXPERIMENTAL.lif
+.\dls24.exe -C1 -F .\firmware\library\dell\PV132T-LTO-314D-LTO4-8-R4-M8-EXPERIMENTAL.lif
 ```
 
 ### ADIC / Quantum Scalar 24 LTO — 314A.GY001
 
 ```powershell
-.\tools\dls24.exe -C1 -F .\firmware\library\adic\SC24-LTO-314A-LTO4-8-R3-M8-EXPERIMENTAL.lif
+.\tools\dls24.exe -C1 -F .\firmware\library\adic\SC24-LTO-314A-LTO4-8-R4-M8-EXPERIMENTAL.lif
 ```
 
 ## Update the IBM RMU
