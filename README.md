@@ -31,19 +31,19 @@ Moving a tape directly into the drive and initializing from inside ITDT is possi
 ### IBM 3582-L23 — 314B.GY001
 
 ```powershell
-.\tools\dls24.exe -C1 -F .\firmware\library\ibm\3582-LTO-314B-LTO4-8-R4-M8-EXPERIMENTAL.lif
+.\tools\dls24.exe -C1 -F .\ibm\3582-LTO-314B-LTO4-8-R4-M8-EXPERIMENTAL.lif
 ```
 
 ### Dell PowerVault 132T LTO — 314D.GY001
 
 ```powershell
-.\dls24.exe -C1 -F .\firmware\library\dell\PV132T-LTO-314D-LTO4-8-R4-M8-EXPERIMENTAL.lif
+.\dls24.exe -C1 -F .\dell\PV132T-LTO-314D-LTO4-8-R4-M8-EXPERIMENTAL.lif
 ```
 
 ### ADIC / Quantum Scalar 24 LTO — 314A.GY001
 
 ```powershell
-.\tools\dls24.exe -C1 -F .\firmware\library\adic\SC24-LTO-314A-LTO4-8-R4-M8-EXPERIMENTAL.lif
+.\tools\dls24.exe -C1 -F .\adic\SC24-LTO-314A-LTO4-8-R4-M8-EXPERIMENTAL.lif
 ```
 
 ## Update the IBM RMU
@@ -57,7 +57,7 @@ Dell or ADIC RMU.** The RMU update is separate from the library update.
 2. Open **Firmware → RMU Firmware** and upload:
 
    ```text
-   firmware/rmu/ibm/IBM-RMU-210C-ConsoleFix4c-EXPERIMENTAL.lif
+   /rmu/ibm/IBM-RMU-210C-ConsoleFix4c-EXPERIMENTAL.lif
    ```
 
 3. Wait for programming and the RMU restart to finish.
